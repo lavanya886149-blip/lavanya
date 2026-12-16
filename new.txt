@@ -1,5 +1,4 @@
 add data
-data added
 good morning
 added new data entry
 
